@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-085"
-  short_description: "手作模型志：用黏土、毛毡、手剪纸和线绳，把照片压成留白中的一座小小手工舞台"
+  short_description: "毛毡与纸牌·手工微缩搭建·定格小片场：用黏土、毛毡、手剪纸和线绳，把照片压成留白中的一座小小手工舞台"
   default_prompt: "Use $xxd-panel-085 to turn my photo into Handmade Model Journal artwork."
 
 policy:

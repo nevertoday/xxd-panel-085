@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 085｜Handmade Model Journal: compresses the subject, materials and story of a photo into a small, quiet handmade miniature stage built from clay, felt, hand-cut paper, string, cardboard and a little matte modelling material, keeping fingerprints, fibres, hand-cut edges and seams on soft matte surfaces; the model fills only about 20–30% of the area, sitting low-centre with lots of whitespace on a very pale matched ground, in fewer, cleaner photo-derived colours with one or two vivid memory accents, and a short title or note made as a tiny sticker, pressed label, hand-cut paper tag or quiet printed caption. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-085 or asks for clay-and-felt miniature, handmade diorama, papercraft model or crafted collectible cover art from a photo.",
-  "short_description": "手作模型志：用黏土、毛毡、手剪纸和线绳，把照片压成留白中的一座小小手工舞台",
+  "short_description": "毛毡与纸牌·手工微缩搭建·定格小片场：用黏土、毛毡、手剪纸和线绳，把照片压成留白中的一座小小手工舞台",
   "zh-CN": {
-    "name": "手作模型志",
+    "name": "毛毡与纸牌·手工微缩搭建·定格小片场",
+    "old_name": "手作模型志",
+    "open": "你拍的静物或海报，到了这儿会变成毛毡、黏土和纸片。摆在桌角，伸手就能拿。",
+    "points": [
+      {
+        "title": "白棉绳领着视线转",
+        "text": "音乐情书那张，本来是光滑爱心，外头绕着细线。成品把细线换成了白棉绳。眼睛先落到粉毛毡心上，再顺着绳子扫过纸星和绒球。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "粉绒球像正在往外弹",
+        "text": "剧团海报那张，连笔的日文标题鼓成细白条，贴在粉毛毡牌上。大大小小的粉绒球，有的落在绿垫和桌上。还有些被细丝挑起，或悬在半空。大小和远近一拉开，静止的球反倒像在往外弹。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "提示词里有个词叫「制作误差」，管的是不让成品太规整。别光报材料名，添上轻微歪斜和手剪毛边，东西才像手做的。",
+    "trick_prompt": "用毛毡、哑光黏土和厚纸板搭成微缩静物，保留纤维、手剪毛边和轻微制作误差；文字印在小纸片上，浅白底配柔和阴影。",
+    "when": "平面海报和桌面静物：一杯果饮、两颗橘子、几枝花，或字醒目的海报。",
     "tagline": "用黏土、毛毡、手剪纸和线绳，把照片搭成大片留白里一座小小的手工舞台。",
     "look": "照片的主体和关键空间关系被重新搭成一件小型手工装置，材料是黏土、毛毡、手剪纸、线绳、纸板和一点哑光塑形材料，看得见指纹、毛毡纤维、纸张厚度、剪刀边、弯曲的线和纸板接缝，还有一点歪斜。它只占画面约 20%–30%，放在中间偏下，四周是大片接近白色的浅底。表面哑光柔和，只有很淡的自然阴影；颜色减少、提亮，留一两处原照片的鲜明颜色作记忆点。标题或注释做成小贴纸、压印标签或手切纸片，字很小。",
     "traits": [
