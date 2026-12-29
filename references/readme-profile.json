@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 085｜Handmade Model Journal: compresses the subject, materials and story of a photo into a small, quiet handmade miniature stage built from clay, felt, hand-cut paper, string, cardboard and a little matte modelling material, keeping fingerprints, fibres, hand-cut edges and seams on soft matte surfaces; the model fills only about 20–30% of the area, sitting low-centre with lots of whitespace on a very pale matched ground, in fewer, cleaner photo-derived colours with one or two vivid memory accents, and a short title or note made as a tiny sticker, pressed label, hand-cut paper tag or quiet printed caption. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-085 or asks for clay-and-felt miniature, handmade diorama, papercraft model or crafted collectible cover art from a photo.",
+  "skill_description": "XXD Panel 085｜Felt and Card · Handmade Miniature Build · Stop-Motion Set: compresses the subject, materials and story of a photo into a small, quiet handmade miniature stage built from clay, felt, hand-cut paper, string, cardboard and a little matte modelling material, keeping fingerprints, fibres, hand-cut edges and seams on soft matte surfaces; the model fills only about 20–30% of the area, sitting low-centre with lots of whitespace on a very pale matched ground, in fewer, cleaner photo-derived colours with one or two vivid memory accents, and a short title or note made as a tiny sticker, pressed label, hand-cut paper tag or quiet printed caption. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-085 or asks for clay-and-felt miniature, handmade diorama, papercraft model or crafted collectible cover art from a photo. Formerly Handmade Model Journal.",
   "short_description": "毛毡与纸牌·手工微缩搭建·定格小片场：用黏土、毛毡、手剪纸和线绳，把照片压成留白中的一座小小手工舞台",
   "zh-CN": {
     "name": "毛毡与纸牌·手工微缩搭建·定格小片场",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Handmade Model Journal",
+    "name": "Felt and Card · Handmade Miniature Build · Stop-Motion Set",
+    "old_name": "Handmade Model Journal",
+    "open": "Your still-life photo or poster gets rebuilt here in felt, clay and paper slips. It sits on the corner of a desk, close enough to pick up.",
+    "points": [
+      {
+        "title": "White cotton string guides your eye",
+        "text": "In the music love-letter poster, the original has a smooth heart with a thin line looped around it. The finished build swaps that line for white cotton string. Your eye lands on the pink felt heart first, then follows the string past the paper stars and pom-poms.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Pink pom-poms seem to pop outward",
+        "text": "In the theatre poster, the joined-up Japanese title puffs up into thin white cord stuck onto a pink felt plaque. Pink pom-poms of different sizes sit around it, with some resting on the green mat and the table. Others are held up on thin wires or float in mid-air. With size and depth separating them, the motionless pom-poms feel like they are popping out.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "The prompt includes the phrase “fabrication error” to keep the result from turning out too tidy. Don't just list the materials. Add slight crookedness and frayed hand-cut edges, so the pieces feel truly handmade.",
+    "trick_prompt": "Build a miniature still life from felt, matte clay and thick cardboard, keeping visible fibres, frayed hand-cut edges and slight fabrication errors; text printed on small paper slips, pale off-white ground with soft shadows.",
+    "when": "Flat posters and tabletop still lifes: a fruit drink, two oranges, a few stems of flowers, or a poster with bold lettering.",
     "tagline": "Builds your photo into a tiny handmade stage of clay, felt, cut paper and string, set in wide whitespace.",
     "look": "The photo's subject and key spatial relationships are rebuilt as a small handmade installation in clay, felt, hand-cut paper, string, cardboard and a little matte modelling material, with visible fingerprints, felt fibres, paper thickness, scissor edges, bent string, board seams and a slight lean. It fills only about 20–30% of the area, placed low-centre, surrounded by a broad near-white pale ground. Surfaces are soft and matte with only faint natural shadow, and colours are fewer and brighter, keeping one or two vivid colours from the photo as memory points. A title or note is made as a tiny sticker, pressed label or hand-cut paper tag in small type.",
     "traits": [
@@ -65,14 +82,31 @@
     ]
   },
   "ja": {
-    "name": "手作り模型手帳",
-    "tagline": "写真を、粘土、フェルト、切り紙、糸で作った小さな手作りの舞台にして、広い余白の中に置きます。",
+    "name": "フェルトと紙片・手作りミニチュア造形・コマ撮りの小舞台",
+    "old_name": "手作り模型手帳",
+    "open": "撮った静物やポスターが、ここではフェルトや粘土、紙片に変わります。机の隅に置いてあるみたいで、手を伸ばせばすぐ取れそうです。",
+    "points": [
+      {
+        "title": "視線をぐるっと導く白い綿ひも",
+        "text": "音楽のラブレターのポスターは、もともとつるんとしたハートの外側を細い線がぐるっと囲んでいました。仕上がりでは、その線が白い綿ひもに置き換わっています。まずピンクのフェルトのハートに目が留まり、ひもをたどって紙の星やポンポンへと視線がめぐっていきます。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "外へ弾けそうなピンクのポンポン",
+        "text": "劇団のポスターでは、線がつながったタイトル文字がぷっくりした細い白いひも状になり、ピンクのフェルトのプレートに貼られています。大小のピンクのポンポンは、緑のマットや机の上に乗っていたり、細いワイヤーで持ち上げられたり、空中に浮かんでいたりします。大きさや遠近の差がはっきりついているので、止まっているはずのポンポンが、かえって外へ弾け出すように見えます。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "プロンプトには「手作りのわずかなズレ」という言葉が入っていて、仕上がりをきっちり整えすぎない役割を持っています。素材名を並べるだけで終わらせず、わずかな歪みや手切りの毛羽立った縁を足すと、ぐっと手作りらしく見えます。",
+    "trick_prompt": "フェルト、マットな粘土、厚紙を使った手作りミニチュア造形の静物。繊維や手切りの毛羽立った縁、手作りのわずかなズレを残し、文字は小さな紙片に印刷。ごく薄いオフホワイトの背景に、柔らかな影を添える。",
+    "when": "平面のポスターや机の上の静物写真に。フルーツドリンク1杯、みかん2つ、数本の花、または文字が目立つポスターがよく合います。",
+    "tagline": "写真をもとに、粘土、フェルト、手切りの紙、ひもを使って、広い余白に手作りの小舞台を組み立てます。",
     "look": "写真の主役と大事な空間の関係を、粘土、フェルト、手で切った紙、糸、厚紙、少しのマットな造形材で小さな手作りの装置として組み直します。指の跡、フェルトの繊維、紙の厚み、はさみの切り口、曲がった糸、厚紙の継ぎ目、少しの傾きが見えます。装置は画面のおよそ 20〜30% だけを占め、中央やや下に置かれ、まわりにはほぼ白の淡い地が広がります。表面は柔らかくマットで、影はごく薄い自然なものだけ。色は数を減らして明るくし、写真の鮮やかな色を一、二か所だけ記憶の手がかりとして残します。タイトルや注記は小さなシール、型押しのラベル、手で切った紙片にして、文字は小さく置きます。",
     "traits": [
       "粘土",
       "フェルト",
-      "手で切った紙",
-      "糸",
+      "手切りの紙",
+      "ひも",
       "マットな素材",
       "主役は20〜30%"
     ],
@@ -88,16 +122,33 @@
     ]
   },
   "ko": {
-    "name": "수제 모형 저널",
-    "tagline": "사진을 점토, 펠트, 오린 종이, 실로 만든 작은 수제 무대로 꾸며 넓은 여백 속에 놓습니다.",
+    "name": "펠트와 종이 카드 · 수제 미니어처 · 스톱모션 세트",
+    "old_name": "수제 모형 저널",
+    "open": "찍어 둔 정물 사진이나 포스터가 여기서는 펠트와 점토, 종이 조각으로 바뀌어요. 책상 한쪽에 놓여 있어 손만 뻗으면 집을 수 있을 것 같아요.",
+    "points": [
+      {
+        "title": "흰 면끈을 따라 도는 시선",
+        "text": "음악 러브레터 쪽을 보면, 원래 포스터에는 매끈한 하트 바깥에 얇은 선이 둘려 있어요. 완성작은 그 선을 흰 면끈으로 바꿨어요. 시선이 먼저 분홍 펠트 하트에 닿고, 이어서 끈을 따라 종이 별과 폼폼을 스쳐 지나가요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "밖으로 튕길 듯한 분홍 폼폼",
+        "text": "극단 포스터 쪽은 이어 쓴 일본어 제목이 볼록하고 가느다란 흰 줄이 되어 분홍 펠트 판에 붙어 있어요. 크고 작은 분홍 폼폼 중 일부는 초록 매트와 테이블 위에 놓여 있어요. 어떤 건 가는 철사에 꽂혀 올라와 있고, 또 어떤 건 공중에 떠 있어요. 크기와 원근감을 크게 살려 놓으니, 멈춰 있는 공이 오히려 밖으로 튕겨 나오는 듯해요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "프롬프트에 '제작 오차'라는 말이 있어요. 완성작이 너무 반듯해지지 않게 막아 주는 장치예요. 재료 이름만 나열하지 말고 약간의 기울어짐과 손으로 자른 거친 가장자리를 함께 적어 주세요. 그래야 정말 손으로 만든 것처럼 보여요.",
+    "trick_prompt": "펠트, 무광 점토, 두꺼운 판지로 만든 미니어처 정물, 섬유 질감과 손으로 자른 거친 가장자리, 약간의 제작 오차를 유지함. 글자는 작은 종이 조각에 인쇄, 오프화이트 바탕에 부드러운 그림자.",
+    "when": "평면 포스터나 테이블 위 정물에 잘 맞아요. 과일 음료 한 잔, 귤 두 개, 꽃 몇 송이, 혹은 글자가 눈에 띄는 포스터가 딱이에요.",
+    "tagline": "점토, 펠트, 손으로 자른 종이, 끈으로 사진 속 장면을 작은 수제 무대로 만들어 넓은 여백 위에 놓습니다.",
     "look": "사진의 주인공과 핵심 공간 관계를 점토, 펠트, 손으로 오린 종이, 실, 판지, 약간의 무광 조형 재료로 작은 수제 설치물처럼 다시 만듭니다. 손자국, 펠트 섬유, 종이 두께, 가위로 자른 가장자리, 휘어진 실, 판지 이음매, 살짝 기운 모습이 보입니다. 설치물은 화면의 약 20~30%만 차지하며 가운데보다 조금 아래에 놓이고, 주변은 거의 흰 연한 바탕이 넓게 펼쳐집니다. 표면은 부드러운 무광이고 그림자는 아주 옅은 자연광 그림자뿐이며, 색은 가짓수를 줄이고 밝혀 원래 사진의 선명한 색 한두 곳만 기억의 단서로 남깁니다. 제목이나 메모는 작은 스티커, 눌러 찍은 라벨, 손으로 자른 종이 조각으로 만들어 작은 글씨로 둡니다.",
     "traits": [
       "점토",
       "펠트",
-      "손으로 오린 종이",
-      "실",
+      "손으로 자른 종이",
+      "끈",
       "무광 재료",
-      "주인공 20~30%"
+      "피사체 20–30%"
     ],
     "good": [
       "귀엽고 알아보기 쉬운 단일 주인공: 고양이, 작은 자동차, 작은 집, 화분",
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "دفتر المجسمات اليدوية",
-    "tagline": "يبني صورتك خشبة مسرح يدوية صغيرة من الصلصال واللبّاد والورق المقصوص والخيوط، وسط فراغ واسع.",
+    "name": "لباد وبطاقات · تركيب مصغر يدوي · استوديو إيقاف الحركة",
+    "old_name": "دفتر المجسمات اليدوية",
+    "open": "صورتك لطبيعة صامتة أو ملصق تتحول هنا إلى لباد وطين وورق. كأنها موضوعة على طرف الطاولة، تكاد تمد يدك لتأخذها.",
+    "points": [
+      {
+        "title": "خيط قطني أبيض يوجّه العين",
+        "text": "في ملصق رسالة الحب الموسيقية، كان القلب في الأصل أملس تحيط به خطوط رفيعة. في العمل النهائي، حلّ خيط قطني أبيض محل الخطوط الرفيعة. تقع العين أولاً على قلب اللباد الوردي، ثم تتبع الخيط مروراً بالنجوم الورقية والكرات الزغبية.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "كرات وردية كأنها تقفز للخارج",
+        "text": "في ملصق الفرقة المسرحية، برز العنوان الياباني المكتوب بخط متصل على شكل شرائط بيضاء رفيعة ملصقة فوق لوحة لباد وردية. تتوزع الكرات الزغبية الوردية بأحجام مختلفة، فيستقر بعضها على قاعدة اللباد الخضراء والطاولة، ويُرفع بعضها الآخر على أسلاك رفيعة أو يبدو معلقاً في الهواء. ومع تباين الحجم والبعد، تبدو الكرات الساكنة كأنها تقفز للخارج.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "يحتوي الموجّه على عبارة «أخطاء الصنع»، ودورها منع النتيجة من أن تبدو مثالية أكثر من اللازم. لا تكتفِ بذكر أسماء الخامات، بل أضف ميلاً خفيفاً وحواف خشنة مقصوصة يدوياً كي تبدو القطع مصنوعة باليد فعلاً.",
+    "trick_prompt": "تركيب مصغر يدوي لطبيعة صامتة من اللباد والطين غير اللامع والورق المقوى، مع إبقاء الألياف والحواف الخشنة المقصوصة يدوياً وأخطاء الصنع الخفيفة؛ نصوص مطبوعة على قصاصات ورق صغيرة، وخلفية فاتحة قريبة من الأبيض مع ظلال ناعمة.",
+    "when": "الملصقات المسطحة والطبيعة الصامتة على الطاولة: كوب مشروب فاكهة، وبرتقالتان، وبضعة أغصان زهور، أو ملصق بنص بارز.",
+    "tagline": "يبني من صورتك مسرحاً صغيراً يدوي الصنع من الطين واللباد والخيوط والورق المقصوص يدوياً، وسط فراغ واسع.",
     "look": "يُعاد بناء العنصر الرئيسي وأهم العلاقات المكانية في الصورة كمجسّم يدوي صغير من الصلصال واللبّاد والورق المقصوص باليد والخيوط والكرتون وقليل من مواد التشكيل المطفأة، تظهر فيه بصمات الأصابع وألياف اللبّاد وسماكة الورق وحواف المقص والخيوط المنحنية ووصلات الكرتون وميل خفيف. لا يشغل إلا نحو 20–30% من المساحة، ويوضع في الوسط مائلاً إلى الأسفل، تحيط به أرضية فاتحة قريبة من الأبيض. الأسطح ناعمة مطفأة بظل طبيعي خافت فقط، والألوان أقل عدداً وأكثر إشراقاً، مع لون أو لونين زاهيين من الصورة كعلامة للذكرى. ويُصنع العنوان أو الملاحظة كملصق صغير أو بطاقة مكبوسة أو قصاصة ورق مقصوصة باليد بحرف صغير.",
     "traits": [
-      "صلصال",
-      "لبّاد",
-      "ورق مقصوص باليد",
+      "طين",
+      "لباد",
+      "ورق مقصوص يدوياً",
       "خيوط",
-      "مواد مطفأة",
-      "العنصر بنسبة 20–30%"
+      "خامات غير لامعة",
+      "العنصر الرئيسي بنسبة 20–30%"
     ],
     "good": [
       "عنصر واحد لطيف سهل التعرّف: قطة، سيارة صغيرة، بيت صغير، نبتة في أصيص",

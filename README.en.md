@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 085｜Handmade Model Journal
+# XXD Panel 085｜Felt and Card · Handmade Miniature Build · Stop-Motion Set
 
 **Builds your photo into a tiny handmade stage of clay, felt, cut paper and string, set in wide whitespace.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Your still-life photo or poster gets rebuilt here in felt, clay and paper slips. It sits on the corner of a desk, close enough to pick up.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="White cotton string guides your eye"><br><strong>White cotton string guides your eye</strong><br>In the music love-letter poster, the original has a smooth heart with a thin line looped around it. The finished build swaps that line for white cotton string. Your eye lands on the pink felt heart first, then follows the string past the paper stars and pom-poms.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Pink pom-poms seem to pop outward"><br><strong>Pink pom-poms seem to pop outward</strong><br>In the theatre poster, the joined-up Japanese title puffs up into thin white cord stuck onto a pink felt plaque. Pink pom-poms of different sizes sit around it, with some resting on the green mat and the table. Others are held up on thin wires or float in mid-air. With size and depth separating them, the motionless pom-poms feel like they are popping out.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The prompt includes the phrase “fabrication error” to keep the result from turning out too tidy. Don't just list the materials. Add slight crookedness and frayed hand-cut edges, so the pieces feel truly handmade.
+
+Copy this line:
+
+> Build a miniature still life from felt, matte clay and thick cardboard, keeping visible fibres, frayed hand-cut edges and slight fabrication errors; text printed on small paper slips, pale off-white ground with soft shadows.
+
+**When to use it:** Flat posters and tabletop still lifes: a fruit drink, two oranges, a few stems of flowers, or a poster with bold lettering.
+
+**Formerly:** Handmade Model Journal<br>**Keywords:** Clay · Felt · Hand-cut paper · String · Matte materials · Subject at 20–30%
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 085 prompt.
 
-- **What it looks like:** The photo's subject and key spatial relationships are rebuilt as a small handmade installation in clay, felt, hand-cut paper, string, cardboard and a little matte modelling material, with visible fingerprints, felt fibres, paper thickness, scissor edges, bent string, board seams and a slight lean. It fills only about 20–30% of the area, placed low-centre, surrounded by a broad near-white pale ground. Surfaces are soft and matte with only faint natural shadow, and colours are fewer and brighter, keeping one or two vivid colours from the photo as memory points. A title or note is made as a tiny sticker, pressed label or hand-cut paper tag in small type.
-- **Keywords:** Clay · Felt · Hand-cut paper · String · Matte materials · Subject at 20–30%
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
